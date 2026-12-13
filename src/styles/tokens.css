@@ -1,0 +1,27 @@
+/* Varad Salon design tokens. Every colour and font in the site goes through these. */
+:root {
+  --linen: #f1ebe1;
+  --oat: #e6dccd;
+  --sand: #d6c8b3;
+  --graphite: #1d1c1b;
+  --basalt: #2a2927;
+  --text-2: #5b544b;
+  --text-on-dark: #efe7da;
+  --text-on-dark-2: #b9afa1;
+  --cognac: #8a5a34;
+  --camel: #a9794f;
+  --brass: #c29a5e;
+  --brass-deep: #9c7842;
+  --hair: rgba(29, 28, 27, 0.16);
+  --hair-dark: rgba(194, 154, 94, 0.35);
+
+  --f-display: "Bodoni Moda Variable", "Bodoni 72", "Didot", "Playfair Display", Georgia, serif;
+  --f-body: "Hanken Grotesk Variable", "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --gutter: clamp(20px, 4vw, 64px);
+  --max: 1440px;
+  --section: clamp(88px, 12vw, 180px);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-io: cubic-bezier(0.65, 0, 0.35, 1);
+  --header-h: 76px;
+}
